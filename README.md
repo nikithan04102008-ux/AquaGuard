@@ -69,6 +69,7 @@ Hardware prototype and source code available. Further documentation is in progre
 The following image shows our AquaGuard hardware prototype.
 
 ![AquaGuard Hardware Setup]
+https://github.com/nikithan04102008-ux/AquaGuard/blob/main/hackathon%20image.jpeg?raw=true
 
 ## Project Demonstration Video
 
